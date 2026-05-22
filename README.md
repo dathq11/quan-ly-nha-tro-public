@@ -52,3 +52,14 @@ Frontend chạy tại `http://localhost:3000`
 ### 4. Đăng nhập
 
 Dùng tài khoản đã cấu hình trong `api/.env` (`AUTH_USERNAME` / `AUTH_PASSWORD`).
+
+---
+
+## Ủng hộ tác giả
+
+Nếu project hữu ích, bạn có thể ủng hộ tác giả qua:
+
+**HOANG QUOC DAT**
+Ngân hàng BIDV — STK: `8892747579`
+
+<img src="qr-donate.JPG" width="250" alt="QR ủng hộ BIDV" />
